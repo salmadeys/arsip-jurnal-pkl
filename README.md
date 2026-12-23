@@ -14,8 +14,7 @@ Aplikasi ini dikembangkan untuk kebutuhan pribadi sebagai **jejak digital (porto
 
 | Tampilan | Keterangan |
 | :--- | :--- |
-| ![Halaman Login](<img width="960" height="600" alt="Screenshot 2026-12-23 095707" src="https://github.com/user-attachments/assets/de9ba090-ab89-4287-8dab-fae2a5455795" />
-) | **Halaman Masuk** — Autentikasi email anggota tim (`Masuk Arsip Jurnal PKL`) berbasis Supabase. |
+| ![Halaman Login](<img width="960" height="600" alt="Screenshot 2026-12-23 095707" src="https://github.com/user-attachments/assets/de9ba090-ab89-4287-8dab-fae2a5455795" />) | **Halaman Masuk** — Autentikasi email anggota tim (`Masuk Arsip Jurnal PKL`) berbasis Supabase. |
 | ![Beranda & Profil](<img width="960" height="600" alt="Screenshot 2026-12-23 095806" src="https://github.com/user-attachments/assets/73e2bc30-c6e0-4840-96e2-f0cbaf8aeaa9" />) | **Beranda & Profil CV** — Ringkasan progres modul, kehadiran, titik T1–T5, tautan karya, serta identitas PKL. |
 | ![Jurnal & Absensi](<img width="960" height="600" alt="Screenshot 2026-12-23 102823" src="https://github.com/user-attachments/assets/c04e170a-af41-4354-b967-85430f934c41" />) | **Form Jurnal & Absensi** — Pencatatan tanggal, jam masuk/pulang, kompetensi, uraian kegiatan, dan tautan bukti. |
 | ![Riwayat Jurnal](<img width="960" height="600" alt="Screenshot 2026-12-23 102831" src="https://github.com/user-attachments/assets/244aaaac-5267-448e-a9bc-cbdb6440973e" />) | **Daftar Entri Jurnal** — Filter pencarian harian beserta tautan artikel/dokumentasi yang tersimpan. |
