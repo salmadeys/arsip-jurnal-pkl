@@ -10,7 +10,7 @@ Aplikasi ini dikembangkan untuk kebutuhan pribadi sebagai **jejak digital (porto
 - **Standar 5 Modul & Titik T1–T5:** Memantau progres kelulusan modul dan menghubungkan tiap titik pengumpulan dengan entri jurnal.
 - **Generator Laporan & Backup:** Pratinjau laporan siap cetak, ekspor PDF/Word, lampiran kode QR, serta fitur *backup/restore* dalam format JSON/CSV.
 
-  ## Tangkapan Layar (Screenshots)
+  ## Tangkapan Layar (Screenshots) jika tidak ada, lihat folder assets
 
 | Tampilan | Keterangan |
 | :--- | :--- |
