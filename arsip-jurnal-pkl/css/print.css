@@ -1,0 +1,26 @@
+@media print {
+  body {
+    background: #fff;
+  }
+  header,
+  .np {
+    display: none !important;
+  }
+  .w {
+    padding: 0;
+    max-width: none;
+  }
+  #doc {
+    padding: 0;
+  }
+  tr {
+    break-inside: avoid;
+  }
+  h2 {
+    break-after: avoid;
+  }
+  @page {
+    size: A4;
+    margin: 2cm;
+  }
+}

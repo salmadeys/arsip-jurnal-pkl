@@ -1,0 +1,13 @@
+/* Token. Padanan Tailwind: theme.extend.colors={ink:'var(--ink)',brand:'var(--brand)',sky:'var(--sky)',mist:'var(--mist)'} */
+:root {
+  --ink: #22324d;
+  --mute: #596780;
+  --brand: #44618f;
+  --sky: #dbe8f8;
+  --mist: #eef0f4;
+  --card: #fdfdfe;
+  --line: #d5dae3;
+  --ok: #dcefe3;
+  --warn: #fbedd0;
+  --bad: #f7dcdc;
+}

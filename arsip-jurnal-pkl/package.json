@@ -1,0 +1,8 @@
+{
+  "name": "arsip-jurnal-pkl",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve@14.2.3 ."
+  }
+}

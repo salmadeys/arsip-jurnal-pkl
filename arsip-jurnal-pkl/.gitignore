@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+backup-pkl-*.json
+jurnal-pkl.csv
+laporan-pkl.doc
